@@ -1,0 +1,1 @@
+console.log('!!! Postinstall from dep-a !!!');

@@ -1,0 +1,1 @@
+console.log('!!! Preinstall from dep-b !!!');

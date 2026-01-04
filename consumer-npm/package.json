@@ -1,0 +1,22 @@
+{
+  "name": "consumer-npm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "engines": {
+    "npm": ">=10.9.4 <11.0.0",
+    "node": ">=22.21.1 <23.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pmhp-dep-a": "1.0.0"
+  }
+}
