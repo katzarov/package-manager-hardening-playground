@@ -12,6 +12,13 @@ we have the following setup
 
 ## NPM
 
+- TODO should actually move all this to this fork I made https://github.com/katzarov/npm-security-best-practices
+- https://snyk.io/articles/npm-security-best-practices-shai-hulud-attack/
+
+- TODO https://github.com/snyk-labs/npq
+
+- tested with whatever min ver is specified in package.json
+
 if we do
 `npm install --before=2026-01-04T19:20:55.760Z`
 we should get dep b 1.0.0 installed and not 1.0.1

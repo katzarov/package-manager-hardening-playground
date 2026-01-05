@@ -27,3 +27,7 @@ test4:
 	- rm -rf node_modules
 	- rm package-lock.json
 	npm install pmhp-dep-a --save-exact
+
+# verify config
+test5:
+	npm config ls
