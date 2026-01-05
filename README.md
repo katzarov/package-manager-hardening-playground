@@ -27,10 +27,14 @@ We need some way to calc the day from now to the past, couple ways with either s
 
 we just do `npm ci`, which does not update the pkg lock so no need to set pkg age cooldown and so on.
 
+## TODO
+
 - TODO should actually move all this to this fork I made https://github.com/katzarov/npm-security-best-practices
 - https://snyk.io/articles/npm-security-best-practices-shai-hulud-attack/
 
 - TODO https://github.com/snyk-labs/npq
+
+## General
 
 - tested with whatever min ver is specified in package.json
 
