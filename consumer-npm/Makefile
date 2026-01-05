@@ -31,3 +31,11 @@ test4:
 # verify config
 test5:
 	npm config ls
+
+# pkg cooldown of X amount of time
+PKGAGELIMIT := $(shell node -e "console.log(new Date(Date.now() - 14*24*60*60*1000).toISOString())")
+test6:
+	- npm install pmhp-dep-a@1.0.0 --save-exact
+	- rm -rf node_modules
+	- rm package-lock.json
+	npm install --before="$(PKGAGELIMIT)"

@@ -12,6 +12,21 @@ we have the following setup
 
 ## NPM
 
+### Adding a new dep with new pkg age cooldown
+
+We need some way to calc the day from now to the past, couple ways with either some shell or node. I guess I'd just prefer node for simplicity sake.
+
+- `PKGAGELIMIT=$(node -e "console.log(new Date(Date.now() - 14*24*60*60*1000).toISOString())")`
+- `PKGAGELIMIT=$(date -u -v -14d +%Y-%m-%dT%H:%M:%SZ)`
+- `echo $PKGAGELIMIT`
+- `npm install pmhp-dep-a --before=$PKGAGELIMIT`
+
+- **`npm install pmhp-dep-a --before=$(node -e "console.log(new Date(Date.now() - 14*24*60*60*1000).toISOString())")`**
+
+### For CI
+
+we just do `npm ci`, which does not update the pkg lock so no need to set pkg age cooldown and so on.
+
 - TODO should actually move all this to this fork I made https://github.com/katzarov/npm-security-best-practices
 - https://snyk.io/articles/npm-security-best-practices-shai-hulud-attack/
 
